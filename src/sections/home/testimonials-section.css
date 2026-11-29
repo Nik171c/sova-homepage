@@ -1,0 +1,129 @@
+.sova-testimonials {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 58% 42%;
+  min-height: 400px;
+  height: 400px;
+  background: #373a25;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 32px;
+}
+
+/* IMAGE */
+
+.sova-testimonials-image {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.sova-testimonials-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* CONTENT */
+
+.sova-testimonials-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 65px;
+  color: #f4eee5;
+  background: #373a25;
+}
+
+/* QUOTE */
+
+.sova-testimonials-text {
+  max-width: 450px;
+  text-align: center;
+}
+
+.sova-testimonials-text blockquote {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(22px, 2vw, 34px);
+  line-height: 1.25;
+  margin: 0 0 22px;
+}
+
+/* AUTHOR */
+
+.sova-testimonials-author {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ARROWS */
+
+.sova-testimonials-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #e8dfd2;
+  font-size: 34px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.sova-testimonials-prev {
+  left: 20px;
+}
+
+.sova-testimonials-next {
+  right: 20px;
+}
+
+/* DOTS */
+
+.sova-testimonials-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  position: absolute;
+  bottom: 22px;
+}
+
+.sova-testimonials-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid #e8dfd2;
+  background: transparent;
+}
+
+.sova-testimonials-dot.active {
+  background: #e8dfd2;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .sova-testimonials {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: auto;
+  }
+
+  .sova-testimonials-image {
+    height: 280px;
+  }
+
+  .sova-testimonials-content {
+    min-height: 280px;
+    padding: 45px 45px 60px;
+  }
+}

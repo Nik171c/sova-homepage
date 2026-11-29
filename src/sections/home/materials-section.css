@@ -1,0 +1,207 @@
+/* ==========================================
+   SOVA — THE ART OF MATERIALS
+========================================== */
+
+.sova-materials {
+  width: calc(100% - 120px);
+  max-width: 1350px;
+
+  margin: 80px auto;
+
+  min-height: 210px;
+
+  display: grid;
+  grid-template-columns: 40% 60%;
+
+  background: #f3eee6;
+
+  overflow: hidden;
+}
+
+/* IMAGE */
+
+.sova-materials-image {
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+}
+
+.sova-materials-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* RIGHT SIDE */
+
+.sova-materials-content {
+  display: grid;
+  grid-template-columns: 1fr 230px;
+
+  align-items: center;
+
+  padding: 25px 35px;
+}
+
+/* TEXT */
+
+.sova-materials-text {
+  padding-right: 25px;
+}
+
+.sova-materials-eyebrow {
+  display: block;
+
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+
+  color: #30271f;
+
+  margin-bottom: 12px;
+}
+
+.sova-materials-text h2 {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 32px;
+  line-height: 1.05;
+  font-weight: 400;
+
+  color: #30271f;
+
+  margin: 0 0 12px;
+}
+
+.sova-materials-text p {
+  font-size: 12px;
+  line-height: 1.5;
+
+  color: #30271f;
+
+  max-width: 420px;
+
+  margin: 0 0 12px;
+}
+
+/* LINK */
+
+.sova-materials-link {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 20px;
+
+  font-size: 11px;
+  color: #30271f;
+
+  text-decoration: none;
+
+  border-bottom: 1px solid #8c7355;
+
+  padding-bottom: 4px;
+
+  transition: gap 0.3s ease;
+}
+
+.sova-materials-link:hover {
+  gap: 28px;
+}
+
+.sova-materials-link span {
+  font-size: 16px;
+}
+
+/* MATERIAL LIST */
+
+.sova-materials-list {
+  border-left: 1px solid #d6cbbd;
+
+  padding-left: 22px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 13px;
+}
+
+.sova-material-item {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  color: #30271f;
+
+  font-size: 12px;
+}
+
+.sova-material-item svg {
+  flex-shrink: 0;
+
+  color: #8d806d;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .sova-materials {
+    width: calc(100% - 60px);
+    grid-template-columns: 35% 65%;
+  }
+
+  .sova-materials-content {
+    grid-template-columns: 1fr 190px;
+    padding: 20px;
+  }
+
+  .sova-materials-text h2 {
+    font-size: 28px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .sova-materials {
+    width: calc(100% - 32px);
+
+    grid-template-columns: 1fr;
+
+    margin: 40px auto;
+  }
+
+  .sova-materials-image {
+    height: 220px;
+  }
+
+  .sova-materials-content {
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+
+    padding: 25px;
+  }
+
+  .sova-materials-text {
+    padding-right: 0;
+  }
+
+  .sova-materials-text h2 {
+    font-size: 36px;
+  }
+
+  .sova-materials-list {
+    border-left: none;
+    border-top: 1px solid #d6cbbd;
+
+    padding: 20px 0 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}

@@ -1,0 +1,478 @@
+/* =================================
+   SOVA COLLECTION
+================================= */
+
+.sova-collection {
+  width: 100%;
+  background: #f3eee6;
+  color: #26231f;
+  padding: 65px 0 100px;
+  overflow: hidden;
+}
+
+/* HEADER */
+
+.sova-collection-header {
+  width: calc(100% - 120px);
+  max-width: 1350px;
+  margin: 0 auto 35px;
+}
+
+.sova-collection-header h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(30px, 3.2vw, 52px);
+  line-height: 1.12;
+  max-width: 850px;
+  margin: 0 0 25px;
+}
+
+.sova-collection-header a {
+  display: inline-block;
+  font-size: 12px;
+  color: #26231f;
+  text-decoration: none;
+  border-bottom: 1px solid #26231f;
+  padding-bottom: 5px;
+}
+
+/* =================================
+   CAROUSEL
+================================= */
+
+.sova-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 1600px;
+  height: clamp(350px, 43vw, 580px);
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.sova-carousel-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* CARDS */
+
+.sova-carousel-card {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  overflow: hidden;
+  cursor: pointer;
+
+  transition:
+    left 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    width 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.7s ease,
+    transform 0.8s ease;
+}
+
+/* CENTER */
+
+.sova-carousel-card.active {
+  left: 20%;
+  width: 60%;
+  z-index: 5;
+  border-radius: 6px;
+}
+
+/* LEFT NEIGHBOUR */
+
+.sova-carousel-card[data-position="-1"] {
+  left: 0;
+  width: 19%;
+  z-index: 2;
+}
+
+/* RIGHT NEIGHBOUR */
+
+.sova-carousel-card[data-position="1"] {
+  left: 81%;
+  width: 19%;
+  z-index: 2;
+}
+
+/* HIDDEN FAR CARDS */
+
+.sova-carousel-card[data-position="-2"] {
+  left: -20%;
+  width: 19%;
+  opacity: 0;
+  z-index: 1;
+}
+
+.sova-carousel-card[data-position="2"] {
+  left: 101%;
+  width: 19%;
+  opacity: 0;
+  z-index: 1;
+}
+
+.sova-carousel-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s ease;
+}
+
+.sova-carousel-card:hover img {
+  transform: scale(1.025);
+}
+
+/* ACTIVE CATEGORY BUTTON */
+
+.sova-carousel-label {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  min-width: 190px;
+
+  background: #f3eee6;
+  color: #26231f;
+  border: none;
+
+  padding: 18px 28px;
+
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  cursor: pointer;
+}
+
+/* ARROWS */
+
+.sova-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  z-index: 20;
+
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+  border: 1px solid rgba(120, 100, 80, 0.25);
+
+  background: #f3eee6;
+  color: #26231f;
+
+  font-size: 22px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.sova-arrow:hover {
+  background: #e6dbcd;
+}
+
+.sova-arrow-left {
+  left: 25px;
+}
+
+.sova-arrow-right {
+  right: 25px;
+}
+
+/* =================================
+   PROGRESS
+================================= */
+
+.sova-carousel-progress {
+  position: relative;
+  width: 60%;
+  max-width: 900px;
+  height: 2px;
+
+  background: #ddd5ca;
+
+  margin: 28px auto 55px;
+  overflow: hidden;
+}
+
+.sova-carousel-progress-active {
+  height: 100%;
+  background: #a58b70;
+
+  transition:
+    transform 0.7s ease,
+    width 0.7s ease;
+}
+
+/* =================================
+   CATEGORY NAV
+================================= */
+
+.sova-category-nav {
+  width: calc(100% - 120px);
+  max-width: 1350px;
+
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+
+  margin: 0 auto 75px;
+}
+
+.sova-category-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+
+  background: transparent;
+  border: none;
+  border-right: 1px solid #ddd5ca;
+
+  padding: 15px 20px;
+
+  text-align: left;
+  cursor: pointer;
+
+  color: #26231f;
+  font-family: Georgia, serif;
+  font-size: 18px;
+
+  transition: color 0.3s ease;
+}
+
+.sova-category-item:first-child {
+  border-left: 1px solid #ddd5ca;
+}
+
+.sova-category-item.selected {
+  color: #a58b70;
+}
+
+.sova-category-arrow {
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+}
+
+/* =================================
+   PRODUCTS
+================================= */
+
+.sova-products {
+  width: calc(100% - 120px);
+  max-width: 1350px;
+  margin: 0 auto;
+
+  animation: sovaFade 0.5s ease;
+}
+
+@keyframes sovaFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sova-products-heading {
+  margin-bottom: 30px;
+}
+
+.sova-products-heading h3 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.sova-products-heading span {
+  font-size: 12px;
+}
+
+/* PRODUCT GRID */
+
+.sova-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.sova-product-card {
+  min-width: 0;
+}
+
+.sova-product-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1.1;
+
+  overflow: hidden;
+  background: #e8e1d8;
+}
+
+.sova-product-photo img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+  object-fit: cover;
+
+  transition: transform 0.7s ease;
+}
+
+.sova-product-card:hover .sova-product-photo img {
+  transform: scale(1.04);
+}
+
+.sova-product-name {
+  padding: 15px 12px;
+
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1000px) {
+  .sova-collection-header,
+  .sova-category-nav,
+  .sova-products {
+    width: calc(100% - 60px);
+  }
+
+  .sova-carousel {
+    height: 420px;
+  }
+
+  .sova-carousel-card.active {
+    left: 15%;
+    width: 70%;
+  }
+
+  .sova-carousel-card[data-position="-1"] {
+    left: 0;
+    width: 14%;
+  }
+
+  .sova-carousel-card[data-position="1"] {
+    left: 86%;
+    width: 14%;
+  }
+
+  .sova-category-item {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+  .sova-collection {
+    padding: 35px 0 55px;
+  }
+
+  .sova-collection-header {
+    width: calc(100% - 30px);
+    margin-bottom: 25px;
+  }
+
+  .sova-collection-header h2 {
+    font-size: 30px;
+  }
+
+  .sova-carousel {
+    height: 330px;
+  }
+
+  .sova-carousel-card.active {
+    left: 8%;
+    width: 84%;
+  }
+
+  .sova-carousel-card[data-position="-1"] {
+    left: -10%;
+    width: 16%;
+  }
+
+  .sova-carousel-card[data-position="1"] {
+    left: 94%;
+    width: 16%;
+  }
+
+  .sova-carousel-card[data-position="-2"],
+  .sova-carousel-card[data-position="2"] {
+    opacity: 0;
+  }
+
+  .sova-carousel-label {
+    bottom: 20px;
+    min-width: 150px;
+    padding: 14px 18px;
+    font-size: 10px;
+  }
+
+  .sova-arrow {
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  .sova-arrow-left {
+    left: 12px;
+  }
+
+  .sova-arrow-right {
+    right: 12px;
+  }
+
+  .sova-carousel-progress {
+    width: 84%;
+    margin: 20px auto 35px;
+  }
+
+  .sova-category-nav {
+    width: calc(100% - 30px);
+    grid-template-columns: repeat(5, minmax(100px, 1fr));
+    overflow-x: auto;
+    margin-bottom: 45px;
+  }
+
+  .sova-category-item {
+    font-size: 13px;
+    padding: 12px;
+  }
+
+  .sova-products {
+    width: calc(100% - 30px);
+  }
+
+  .sova-products-heading h3 {
+    font-size: 30px;
+  }
+
+  .sova-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .sova-product-name {
+    font-size: 14px;
+    padding: 10px 6px;
+  }
+}

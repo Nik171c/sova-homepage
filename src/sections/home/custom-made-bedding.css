@@ -1,0 +1,128 @@
+.sova-custom-made {
+  width: 100%;
+  min-height: 340px;
+  display: grid;
+  grid-template-columns: 42% 58%;
+  background: #f4eee6;
+  border-radius: 18px;
+  overflow: hidden;
+  margin: 60px auto;
+}
+
+.sova-custom-content {
+  padding: 35px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.sova-custom-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #30271f;
+  margin-bottom: 14px;
+}
+
+.sova-custom-content h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 3.2vw, 48px);
+  line-height: 0.98;
+  font-weight: 400;
+  color: #30271f;
+  margin: 0 0 16px;
+}
+
+.sova-custom-content p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #30271f;
+  max-width: 430px;
+  margin: 0 0 10px;
+}
+
+.sova-custom-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  width: fit-content;
+  margin-top: 14px;
+  padding: 13px 20px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #b18a52, #805b2c);
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.sova-custom-button:hover {
+  transform: translateY(-2px);
+}
+
+.sova-custom-button span {
+  font-size: 18px;
+}
+
+.sova-custom-image {
+  position: relative;
+  min-height: 340px;
+}
+
+.sova-custom-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .sova-custom-made {
+    grid-template-columns: 45% 55%;
+  }
+
+  .sova-custom-content {
+    padding: 25px;
+  }
+
+  .sova-custom-content p {
+    font-size: 12px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .sova-custom-made {
+    grid-template-columns: 1fr;
+    margin: 35px auto;
+    border-radius: 12px;
+  }
+
+  .sova-custom-content {
+    padding: 28px 24px;
+  }
+
+  .sova-custom-content h2 {
+    font-size: 38px;
+  }
+
+  .sova-custom-image {
+    min-height: 260px;
+  }
+
+  .sova-custom-image img {
+    min-height: 260px;
+    max-height: 350px;
+  }
+}

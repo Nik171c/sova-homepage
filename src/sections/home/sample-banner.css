@@ -1,0 +1,123 @@
+.sova-sample-banner {
+  width: 100%;
+  min-height: 120px;
+  background-image: url("/images/hero/mountains.png");
+  background-size: cover;
+  background-position: center 55%;
+  position: relative;
+  overflow: hidden;
+}
+
+.sova-sample-overlay {
+  width: 100%;
+  min-height: 120px;
+  background: linear-gradient(
+    90deg,
+    rgba(13, 29, 43, 0.72) 0%,
+    rgba(13, 29, 43, 0.35) 55%,
+    rgba(13, 29, 43, 0.15) 100%
+  );
+}
+
+.sova-sample-container {
+  width: min(100% - 100px, 1440px);
+  min-height: 120px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.sova-sample-text h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  color: #f5eee4;
+  margin: 0 0 8px;
+}
+
+.sova-sample-text p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #f5eee4;
+  margin: 0;
+}
+
+.sova-sample-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  min-width: 165px;
+  padding: 15px 22px;
+
+  background: #b89a5a;
+  color: #1c2935;
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  transition: all 0.3s ease;
+}
+
+.sova-sample-button span {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.sova-sample-button:hover {
+  background: #d0b277;
+}
+
+.sova-sample-button:hover span {
+  transform: translateX(5px);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .sova-sample-container {
+    width: calc(100% - 50px);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .sova-sample-banner,
+  .sova-sample-overlay {
+    min-height: 210px;
+  }
+
+  .sova-sample-container {
+    width: calc(100% - 40px);
+    min-height: 210px;
+
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 22px;
+  }
+
+  .sova-sample-text h2 {
+    font-size: 23px;
+  }
+
+  .sova-sample-text p {
+    font-size: 11px;
+  }
+
+  .sova-sample-text p br {
+    display: none;
+  }
+
+  .sova-sample-button {
+    padding: 12px 18px;
+  }
+}
