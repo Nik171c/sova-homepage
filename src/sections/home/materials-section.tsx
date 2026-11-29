@@ -1,6 +1,17 @@
 import "./materials-section.css";
 
-const materials = [
+type MaterialIconType = "cloud" | "leaf";
+
+type Material = {
+  name: string;
+  icon: MaterialIconType;
+};
+
+type MaterialIconProps = {
+  type: MaterialIconType;
+};
+
+const materials: Material[] = [
   {
     name: "Egyptian Cotton",
     icon: "cloud",
@@ -19,7 +30,7 @@ const materials = [
   },
 ];
 
-function MaterialIcon({ type }) {
+function MaterialIcon({ type }: MaterialIconProps) {
   if (type === "cloud") {
     return (
       <svg
@@ -54,16 +65,12 @@ function MaterialIcon({ type }) {
 export default function MaterialsSection() {
   return (
     <section className="sova-materials">
-      {/* IMAGE */}
-
       <div className="sova-materials-image">
         <img
           src="/images/hero/cotton-material.jpg"
           alt="Natural cotton fibers"
         />
       </div>
-
-      {/* CONTENT */}
 
       <div className="sova-materials-content">
         <div className="sova-materials-text">
@@ -86,13 +93,10 @@ export default function MaterialsSection() {
           </a>
         </div>
 
-        {/* MATERIAL LIST */}
-
         <div className="sova-materials-list">
           {materials.map((material) => (
             <div className="sova-material-item" key={material.name}>
               <MaterialIcon type={material.icon} />
-
               <span>{material.name}</span>
             </div>
           ))}
