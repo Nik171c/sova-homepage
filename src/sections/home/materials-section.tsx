@@ -30,7 +30,7 @@ const materials: Material[] = [
   },
 ];
 
-function MaterialIcon({ type }: { type: "cloud" | "leaf" }) {
+function MaterialIcon({ type }: MaterialIconProps) {
   if (type === "cloud") {
     return (
       <svg
