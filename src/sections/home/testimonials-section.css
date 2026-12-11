@@ -1,4 +1,4 @@
-.sova-testimonials {
+.aura-testimonials {
   width: 100%;
   display: grid;
   grid-template-columns: 58% 42%;
@@ -10,16 +10,39 @@
   z-index: 1;
   margin-bottom: 32px;
 }
+.aura-testimonials-heading {
+  text-align: center;
+  padding: 40px 0 24px;
+}
+
+.aura-testimonials-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #201b17;
+}
+
+.aura-testimonials-heading h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(26px, 2.6vw, 38px);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  color: #201b17;
+}
 
 /* IMAGE */
 
-.sova-testimonials-image {
+.aura-testimonials-image {
   width: 100%;
   height: 400px;
   overflow: hidden;
 }
 
-.sova-testimonials-image img {
+.aura-testimonials-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -29,7 +52,7 @@
 
 /* CONTENT */
 
-.sova-testimonials-content {
+.aura-testimonials-content {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -42,12 +65,12 @@
 
 /* QUOTE */
 
-.sova-testimonials-text {
+.aura-testimonials-text {
   max-width: 450px;
   text-align: center;
 }
 
-.sova-testimonials-text blockquote {
+.aura-testimonials-text blockquote {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-style: italic;
   font-weight: 400;
@@ -58,7 +81,7 @@
 
 /* AUTHOR */
 
-.sova-testimonials-author {
+.aura-testimonials-author {
   display: block;
   font-size: 10px;
   letter-spacing: 2px;
@@ -67,7 +90,7 @@
 
 /* ARROWS */
 
-.sova-testimonials-arrow {
+.aura-testimonials-arrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -79,17 +102,17 @@
   padding: 10px;
 }
 
-.sova-testimonials-prev {
+.aura-testimonials-prev {
   left: 20px;
 }
 
-.sova-testimonials-next {
+.aura-testimonials-next {
   right: 20px;
 }
 
 /* DOTS */
 
-.sova-testimonials-dots {
+.aura-testimonials-dots {
   display: flex;
   justify-content: center;
   gap: 12px;
@@ -97,7 +120,7 @@
   bottom: 22px;
 }
 
-.sova-testimonials-dot {
+.aura-testimonials-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -105,24 +128,24 @@
   background: transparent;
 }
 
-.sova-testimonials-dot.active {
+.aura-testimonials-dot.active {
   background: #e8dfd2;
 }
 
 /* MOBILE */
 
 @media (max-width: 600px) {
-  .sova-testimonials {
+  .aura-testimonials {
     grid-template-columns: 1fr;
     height: auto;
     min-height: auto;
   }
 
-  .sova-testimonials-image {
+  .aura-testimonials-image {
     height: 280px;
   }
 
-  .sova-testimonials-content {
+  .aura-testimonials-content {
     min-height: 280px;
     padding: 45px 45px 60px;
   }

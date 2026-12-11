@@ -12,7 +12,7 @@ const materials = [
       "Strong, high-quality yarn",
       "Comfort for everyday use",
     ],
-    image: "/images/materials/egyptian-cotton.jpg",
+    image: "/images/materials/material-egyptian-cotton.jpg",
   },
   {
     name: "SUPIMA® Cotton",
@@ -25,7 +25,7 @@ const materials = [
       "Smooth surface",
       "Reduced pilling",
     ],
-    image: "/images/materials/supima-cotton.jpg",
+    image: "/images/materials/material-supima-cotton.jpg",
   },
   {
     name: "European Linen",
@@ -38,7 +38,7 @@ const materials = [
       "Comfort in different temperatures",
       "Distinctive natural appearance",
     ],
-    image: "/images/materials/european-linen.jpg",
+    image: "/images/materials/material-european-linen.jpg",
   },
   {
     name: "Silk",
@@ -51,7 +51,7 @@ const materials = [
       "Natural elegance",
       "Exclusive premium feel",
     ],
-    image: "/images/materials/silk.jpg",
+    image: "/images/materials/material-silk.jpg",
   },
 ];
 

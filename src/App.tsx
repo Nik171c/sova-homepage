@@ -8,10 +8,12 @@ import BeddingCarousel from "./sections/home/bedding-showcase";
 import CustomMadeBedding from "./sections/home/custom-made-bedding";
 import MaterialsSection from "./sections/home/materials-section";
 import MaterialsDetails from "./sections/home/materials-details";
-import SovaBeliefs from "./sections/home/sova-beliefs";
+import AuraBeliefs from "./sections/home/aura-beliefs";
 import Testimonials from "./sections/home/testimonials";
 import SampleBanner from "./sections/home/sample-banner";
+import BeddingCatalogPage from "./pages/bedding-catalog-page";
 import Footer from "./components/layout/footer";
+import ProductDetail from "./pages/product-detail";
 
 function App() {
   const [pathname, setPathname] = useState(window.location.pathname);
@@ -37,6 +39,35 @@ function App() {
     );
   }
 
+  if (pathname === "/collections/bedding") {
+    return (
+      <>
+        <Header variant="catalog" />
+        <BeddingCatalogPage />
+        <Footer />
+      </>
+    );
+  }
+
+  // BEDDING COLLECTION CATALOG
+  if (pathname === "/collections/bedding") {
+    return (
+      <>
+        <Header variant="catalog" />
+        <BeddingCatalogPage />
+        <Footer />
+      </>
+    );
+  }
+
+  // ALL PRODUCT DETAIL PAGES
+  if (pathname.startsWith("/products/")) {
+    const productSlug = pathname.split("/").filter(Boolean).pop() || "";
+
+    return <ProductDetail productSlug={productSlug} />;
+  }
+
+  // HOME PAGE
   return (
     <>
       <Header />
@@ -48,7 +79,7 @@ function App() {
         <BedroomShowcase />
         <CustomMadeBedding />
         <MaterialsSection />
-        <SovaBeliefs />
+        <AuraBeliefs />
         <Testimonials />
         <SampleBanner />
       </main>

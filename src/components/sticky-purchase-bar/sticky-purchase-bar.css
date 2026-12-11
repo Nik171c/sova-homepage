@@ -1,0 +1,437 @@
+.aura-sticky-wrapper {
+  position: fixed;
+  z-index: 1000;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  color: #252321;
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+/* GLASS BACKGROUND */
+
+.aura-sticky-bar {
+  min-height: 116px;
+  width: 100%;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(250px, 1.1fr) minmax(430px, 1.8fr) minmax(
+      170px,
+      0.8fr
+    ) minmax(260px, 1fr);
+  align-items: center;
+  gap: 28px;
+  padding: 18px 36px;
+
+  background: rgba(250, 247, 242, 0.88);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 -8px 35px rgba(40, 35, 30, 0.1);
+}
+
+/* PRODUCT INFORMATION */
+
+.aura-product-info {
+  border-right: 1px solid rgba(120, 110, 100, 0.18);
+  padding-right: 25px;
+}
+
+.aura-brand {
+  font-family: Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-bottom: 5px;
+}
+
+.aura-product-info h2 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 6px;
+}
+
+.aura-total-price {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+/* ORDER COMPONENTS */
+
+.aura-components-section {
+  border-right: 1px solid rgba(120, 110, 100, 0.18);
+  padding-right: 25px;
+  min-width: 0;
+}
+
+.aura-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.aura-components {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.aura-component {
+  position: relative;
+  min-height: 66px;
+  border: 1px solid rgba(80, 70, 60, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.32);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  color: #252321;
+  font-size: 12px;
+  transition: all 0.25s ease;
+}
+
+.aura-component:hover {
+  background: rgba(255, 255, 255, 0.75);
+  border-color: #b77a3e;
+}
+
+.aura-component.active {
+  border: 1px solid #b77a3e;
+  background: rgba(184, 125, 64, 0.1);
+  color: #a66c32;
+}
+
+.aura-component-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.aura-component-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.7;
+}
+
+.aura-empty-circle {
+  width: 12px;
+  height: 12px;
+  border: 1px solid #c9c3bb;
+  border-radius: 50%;
+}
+
+/* QUANTITY */
+
+.aura-quantity-section {
+  border-right: 1px solid rgba(120, 110, 100, 0.18);
+  padding-right: 25px;
+}
+
+.aura-quantity-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  height: 45px;
+  padding: 0 12px;
+  border: 1px solid rgba(80, 70, 60, 0.16);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.38);
+}
+
+.aura-quantity-control button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.aura-quantity-control span {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* PURCHASE BUTTONS */
+
+.aura-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.aura-buy-button,
+.aura-cart-button {
+  height: 48px;
+  border-radius: 30px;
+  padding: 0 22px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.aura-buy-button {
+  color: white;
+  border: 1px solid #ae753d;
+  background: linear-gradient(110deg, #c18a4d, #a96d31);
+}
+
+.aura-buy-button:hover {
+  background: #98612f;
+}
+
+.aura-cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #242321;
+  background: rgba(255, 255, 255, 0.35);
+  border: 1px solid #292725;
+}
+
+.aura-cart-button:hover {
+  background: #292725;
+  color: white;
+}
+
+/* SPECIFICATIONS POPOVER */
+
+.aura-details-popover {
+  position: absolute;
+  bottom: calc(100% + 16px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  padding: 22px;
+  border-radius: 17px;
+
+  background: rgba(250, 247, 242, 0.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow: 0 10px 45px rgba(40, 30, 20, 0.18);
+  animation: auraPopoverIn 0.25s ease;
+}
+
+@keyframes auraPopoverIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.aura-details-popover h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 0 25px 3px 0;
+}
+
+.aura-popover-subtitle {
+  font-family: Georgia, serif;
+  font-size: 14px;
+  margin: 0;
+}
+
+.aura-popover-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.aura-popover-divider {
+  height: 1px;
+  background: rgba(80, 70, 60, 0.12);
+  margin: 14px 0;
+}
+
+.aura-details-popover h4 {
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.aura-size-list {
+  display: grid;
+  gap: 7px;
+}
+
+.aura-size-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px;
+  border: 1px solid rgba(80, 70, 60, 0.12);
+  border-radius: 9px;
+  font-size: 12px;
+}
+
+.aura-size-option.active {
+  background: #f1e5d6;
+  border-color: #c39462;
+}
+
+.aura-size-radio {
+  width: 14px;
+  height: 14px;
+  border: 1px solid #b77a3e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: #a66c32;
+  flex-shrink: 0;
+}
+
+.aura-specifications {
+  display: grid;
+}
+
+.aura-spec-row {
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(80, 70, 60, 0.1);
+  font-size: 11px;
+}
+
+.aura-spec-row strong {
+  font-weight: 500;
+}
+
+.aura-care-icons {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  padding-top: 17px;
+  font-size: 20px;
+}
+
+.aura-popover-pointer {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  background: #faf7f2;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .aura-sticky-bar {
+    grid-template-columns: 1fr 1.5fr 0.8fr;
+    gap: 15px;
+    padding: 14px 20px;
+  }
+
+  .aura-product-info {
+    grid-column: 1;
+  }
+
+  .aura-components-section {
+    grid-column: 2;
+  }
+
+  .aura-quantity-section {
+    grid-column: 3;
+    border-right: none;
+  }
+
+  .aura-actions {
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .aura-sticky-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 12px 14px;
+  }
+
+  .aura-product-info {
+    grid-column: 1 / -1;
+    border-right: none;
+    border-bottom: 1px solid rgba(120, 110, 100, 0.18);
+    padding: 0 0 10px;
+  }
+
+  .aura-product-info h2 {
+    font-size: 18px;
+  }
+
+  .aura-total-price {
+    font-size: 17px;
+  }
+
+  .aura-components-section {
+    grid-column: 1 / -1;
+    border-right: none;
+    padding: 0;
+  }
+
+  .aura-component {
+    min-height: 58px;
+    font-size: 10px;
+  }
+
+  .aura-quantity-section {
+    grid-column: 1;
+    border-right: none;
+    padding: 0;
+  }
+
+  .aura-actions {
+    grid-column: 2;
+    gap: 6px;
+  }
+
+  .aura-buy-button {
+    display: none;
+  }
+
+  .aura-cart-button {
+    height: 42px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .aura-details-popover {
+    width: 310px;
+    left: 50%;
+  }
+}

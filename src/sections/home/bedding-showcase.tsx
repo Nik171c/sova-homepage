@@ -73,30 +73,30 @@ export default function BeddingShowcase() {
   };
 
   return (
-    <section className="sova-collection">
+    <section className="aura-collection">
       {/* HEADER */}
 
-      <div className="sova-collection-header">
+      <div className="aura-collection-header">
         <h2>
           Premium bedding solutions for luxury hotels, boutique resorts and
           private retreats.
         </h2>
 
-        <a href="#sova-products">Explore the collection</a>
+        <a href="#aura-products">Explore the collection</a>
       </div>
 
       {/* CAROUSEL */}
 
-      <div className="sova-carousel">
+      <div className="aura-carousel">
         <button
-          className="sova-arrow sova-arrow-left"
+          className="aura-arrow aura-arrow-left"
           onClick={prevSlide}
           aria-label="Previous collection"
         >
           ←
         </button>
 
-        <div className="sova-carousel-track">
+        <div className="aura-carousel-track">
           {categories.map((category, index) => {
             const distance =
               (index - activeIndex + categories.length) % categories.length;
@@ -107,7 +107,7 @@ export default function BeddingShowcase() {
             return (
               <div
                 key={category.id}
-                className={`sova-carousel-card ${
+                className={`aura-carousel-card ${
                   index === activeIndex ? "active" : ""
                 }`}
                 data-position={position}
@@ -117,10 +117,15 @@ export default function BeddingShowcase() {
 
                 {index === activeIndex && (
                   <button
-                    className="sova-carousel-label"
+                    className="aura-carousel-label"
                     onClick={(e) => {
                       e.stopPropagation();
-                      setActiveIndex(index);
+
+                      if (category.id === "bedding") {
+                        window.location.assign("/collections/bedding");
+                      } else {
+                        setActiveIndex(index);
+                      }
                     }}
                   >
                     {category.name}
@@ -132,7 +137,7 @@ export default function BeddingShowcase() {
         </div>
 
         <button
-          className="sova-arrow sova-arrow-right"
+          className="aura-arrow aura-arrow-right"
           onClick={nextSlide}
           aria-label="Next collection"
         >
@@ -142,9 +147,9 @@ export default function BeddingShowcase() {
 
       {/* PROGRESS */}
 
-      <div className="sova-carousel-progress">
+      <div className="aura-carousel-progress">
         <div
-          className="sova-carousel-progress-active"
+          className="aura-carousel-progress-active"
           style={{
             width: `${100 / categories.length}%`,
             transform: `translateX(${activeIndex * 100}%)`,
@@ -154,45 +159,71 @@ export default function BeddingShowcase() {
 
       {/* CATEGORY NAVIGATION */}
 
-      <div className="sova-category-nav">
+      <div className="aura-category-nav">
         {categories.map((category, index) => (
           <button
             key={category.id}
-            className={`sova-category-item ${
+            className={`aura-category-item ${
               activeIndex === index ? "selected" : ""
             }`}
-            onClick={() => setActiveIndex(index)}
+            onClick={() => {
+              if (category.id === "bedding") {
+                window.location.assign("/collections/bedding");
+              } else {
+                setActiveIndex(index);
+              }
+            }}
           >
             <span>{category.name}</span>
-            <span className="sova-category-arrow">→</span>
+            <span className="aura-category-arrow">→</span>
           </button>
         ))}
       </div>
 
       {/* PRODUCTS */}
 
-      <div className="sova-products" id="sova-products" key={activeCategory.id}>
-        <div className="sova-products-heading">
+      <div className="aura-products" id="aura-products" key={activeCategory.id}>
+        <div className="aura-products-heading">
           <h3>{activeCategory.name}</h3>
 
           <span>Discover the collection</span>
         </div>
 
-        <div className="sova-products-grid">
-          {activeCategory.products.map((image, index) => (
-            <article
-              className="sova-product-card"
-              key={`${activeCategory.id}-${index}`}
-            >
-              <div className="sova-product-photo">
-                <img src={image} alt={`${activeCategory.name} ${index + 1}`} />
-              </div>
+        <div className="aura-products-grid">
+          {activeCategory.products.map((image, index) => {
+            const productCard = (
+              <>
+                <div className="aura-product-photo">
+                  <img
+                    src={image}
+                    alt={`${activeCategory.name} ${index + 1}`}
+                  />
+                </div>
 
-              <div className="sova-product-name">
-                {activeCategory.name} {String(index + 1).padStart(2, "0")}
-              </div>
-            </article>
-          ))}
+                <div className="aura-product-name">
+                  {activeCategory.name} {String(index + 1).padStart(2, "0")}
+                </div>
+              </>
+            );
+
+            return (
+              <article
+                className="aura-product-card"
+                key={`${activeCategory.id}-${index}`}
+                onClick={() => {
+                  if (activeCategory.id === "bedding") {
+                    window.location.assign("/collections/bedding");
+                  }
+                }}
+                style={{
+                  cursor:
+                    activeCategory.id === "bedding" ? "pointer" : "default",
+                }}
+              >
+                {productCard}
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

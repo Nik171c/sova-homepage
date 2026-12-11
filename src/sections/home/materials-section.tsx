@@ -64,17 +64,17 @@ function MaterialIcon({ type }: MaterialIconProps) {
 
 export default function MaterialsSection() {
   return (
-    <section className="sova-materials">
-      <div className="sova-materials-image">
+    <section className="aura-materials">
+      <div className="aura-materials-image">
         <img
           src="/images/hero/cotton-material.jpg"
           alt="Natural cotton fibers"
         />
       </div>
 
-      <div className="sova-materials-content">
-        <div className="sova-materials-text">
-          <span className="sova-materials-eyebrow">THE ART OF MATERIALS</span>
+      <div className="aura-materials-content">
+        <div className="aura-materials-text">
+          <span className="aura-materials-eyebrow">THE ART OF MATERIALS</span>
 
           <h2>
             Exceptional
@@ -87,15 +87,15 @@ export default function MaterialsSection() {
             Selected for a superior sleep experience.
           </p>
 
-          <a href="/materials" className="sova-materials-link">
+          <a href="/materials" className="aura-materials-link">
             Explore Materials
             <span>→</span>
           </a>
         </div>
 
-        <div className="sova-materials-list">
+        <div className="aura-materials-list">
           {materials.map((material) => (
-            <div className="sova-material-item" key={material.name}>
+            <div className="aura-material-item" key={material.name}>
               <MaterialIcon type={material.icon} />
               <span>{material.name}</span>
             </div>

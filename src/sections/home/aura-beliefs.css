@@ -1,4 +1,4 @@
-.sova-beliefs {
+.aura-beliefs {
   width: 100%;
   background: #f4eee5;
   display: grid;
@@ -11,32 +11,32 @@
 
 /* TEXT */
 
-.sova-beliefs-content {
+.aura-beliefs-content {
   padding: 35px 45px 35px 0;
   max-width: 480px;
 }
 
-.sova-beliefs-eyebrow {
+.aura-beliefs-eyebrow {
   display: flex;
   align-items: center;
   gap: 14px;
   margin-bottom: 20px;
 }
 
-.sova-beliefs-eyebrow span {
+.aura-beliefs-eyebrow span {
   font-size: 11px;
   letter-spacing: 3px;
   white-space: nowrap;
   color: #5a4938;
 }
 
-.sova-beliefs-line {
+.aura-beliefs-line {
   height: 1px;
   width: 100%;
   background: #cbb79b;
 }
 
-.sova-beliefs-content h2 {
+.aura-beliefs-content h2 {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: clamp(36px, 3.2vw, 52px);
   font-weight: 400;
@@ -45,7 +45,7 @@
   margin: 0 0 22px;
 }
 
-.sova-beliefs-content p {
+.aura-beliefs-content p {
   font-family: inherit;
   font-size: 14px;
   line-height: 1.55;
@@ -55,7 +55,7 @@
 
 /* BUTTON */
 
-.sova-beliefs-button {
+.aura-beliefs-button {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
@@ -70,19 +70,19 @@
   transition: all 0.3s ease;
 }
 
-.sova-beliefs-button:hover {
+.aura-beliefs-button:hover {
   background: #85602f;
   transform: translateY(-2px);
 }
 
-.sova-beliefs-arrow {
+.aura-beliefs-arrow {
   font-size: 18px;
   line-height: 1;
 }
 
 /* IMAGE */
 
-.sova-beliefs-image {
+.aura-beliefs-image {
   width: 100%;
   height: 100%;
   min-height: 420px;
@@ -91,7 +91,7 @@
   border-radius: 8px 0 0 8px;
 }
 
-.sova-beliefs-image img {
+.aura-beliefs-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -102,20 +102,20 @@
 /* TABLET */
 
 @media (max-width: 900px) {
-  .sova-beliefs {
+  .aura-beliefs {
     grid-template-columns: 1fr 1fr;
     padding-left: 3%;
   }
 
-  .sova-beliefs-content {
+  .aura-beliefs-content {
     padding-right: 25px;
   }
 
-  .sova-beliefs-content h2 {
+  .aura-beliefs-content h2 {
     font-size: 38px;
   }
 
-  .sova-beliefs-image {
+  .aura-beliefs-image {
     min-height: 350px;
   }
 }
@@ -123,25 +123,25 @@
 /* MOBILE */
 
 @media (max-width: 600px) {
-  .sova-beliefs {
+  .aura-beliefs {
     grid-template-columns: 1fr;
     padding: 35px 20px;
   }
 
-  .sova-beliefs-content {
+  .aura-beliefs-content {
     max-width: 100%;
     padding: 0 0 30px;
   }
 
-  .sova-beliefs-content h2 {
+  .aura-beliefs-content h2 {
     font-size: 42px;
   }
 
-  .sova-beliefs-content p {
+  .aura-beliefs-content p {
     font-size: 14px;
   }
 
-  .sova-beliefs-image {
+  .aura-beliefs-image {
     height: 320px;
     min-height: 320px;
     border-radius: 6px;

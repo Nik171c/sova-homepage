@@ -20,7 +20,7 @@ const footerColumns = [
   },
   {
     title: "Our Story",
-    links: ["About SOVA", "Sustainability", "Journal"],
+    links: ["About AURA", "Sustainability", "Journal"],
   },
   {
     title: "Contact",
@@ -30,27 +30,27 @@ const footerColumns = [
 
 export default function Footer() {
   return (
-    <footer className="sova-footer">
-      <div className="sova-footer-main">
+    <footer className="aura-footer">
+      <div className="aura-footer-main">
         {/* BRAND */}
-        <div className="sova-footer-brand">
-          <a href="/" className="sova-footer-logo">
-            SOVA
+        <div className="aura-footer-brand">
+          <a href="/" className="aura-footer-logo">
+            AURA
           </a>
 
-          <span className="sova-footer-brand-subtitle">
+          <span className="aura-footer-brand-subtitle">
             NORWEGIAN LUXURY BEDDING
           </span>
         </div>
 
         {/* NAVIGATION */}
-        <div className="sova-footer-navigation">
+        <div className="aura-footer-navigation">
           {footerColumns.map((column) => (
-            <div className="sova-footer-column" key={column.title}>
+            <div className="aura-footer-column" key={column.title}>
               <h4>{column.title}</h4>
 
               {column.links.map((link) => (
-                <a href="#" key={link} className="sova-footer-link">
+                <a href="#" key={link} className="aura-footer-link">
                   {link}
                 </a>
               ))}
@@ -59,10 +59,10 @@ export default function Footer() {
         </div>
 
         {/* NEWSLETTER */}
-        <div className="sova-footer-newsletter">
-          <h4>Join SOVA</h4>
+        <div className="aura-footer-newsletter">
+          <h4>Join AURA</h4>
 
-          <form className="sova-footer-form">
+          <form className="aura-footer-form">
             <input
               type="email"
               placeholder="Your e-mail"
@@ -74,7 +74,7 @@ export default function Footer() {
             </button>
           </form>
 
-          <div className="sova-footer-socials">
+          <div className="aura-footer-socials">
             <a href="#" aria-label="Instagram">
               ◎
             </a>
@@ -92,12 +92,12 @@ export default function Footer() {
       </div>
 
       {/* BOTTOM */}
-      <div className="sova-footer-bottom">
-        <span className="sova-footer-copyright">
-          © 2026 SOVA. All rights reserved.
+      <div className="aura-footer-bottom">
+        <span className="aura-footer-copyright">
+          © 2026 AURA. All rights reserved.
         </span>
 
-        <div className="sova-footer-legal">
+        <div className="aura-footer-legal">
           <a href="#">Terms & Conditions</a>
           <a href="#">Privacy Policy</a>
           <a href="#">Cookies</a>

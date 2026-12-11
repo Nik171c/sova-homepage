@@ -30,7 +30,7 @@ export default function HospitalityCards() {
           <div className="collection-image">
             <img
               src="/images/hero/hotel-bedding.jpg"
-              alt="SOVA Hotel collection"
+              alt="aura Hotel collection"
             />
           </div>
         </article>
@@ -61,7 +61,7 @@ export default function HospitalityCards() {
           <div className="collection-image">
             <img
               src="/images/hero/hytter-bedding.jpg"
-              alt="SOVA Hytter collection"
+              alt="aura Hytter collection"
             />
           </div>
         </article>

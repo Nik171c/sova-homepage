@@ -1,13 +1,13 @@
-import "./sova-beliefs.css";
+import "./aura-beliefs.css";
 
-export default function SovaBeliefs() {
+export default function AuraBeliefs() {
   return (
-    <section className="sova-beliefs" id="beliefs">
+    <section className="aura-beliefs" id="beliefs">
       {/* TEXT */}
-      <div className="sova-beliefs-content">
-        <div className="sova-beliefs-eyebrow">
+      <div className="aura-beliefs-content">
+        <div className="aura-beliefs-eyebrow">
           <span>OUR BELIEFS</span>
-          <div className="sova-beliefs-line"></div>
+          <div className="aura-beliefs-line"></div>
         </div>
 
         <h2>
@@ -18,7 +18,7 @@ export default function SovaBeliefs() {
 
         <p>
           We believe that true comfort should not come at the expense of nature.
-          For SOVA, luxury is natural materials, a conscious choice, lasting
+          For AURA, luxury is natural materials, a conscious choice, lasting
           quality, and respect for the world we live in.
         </p>
 
@@ -28,17 +28,17 @@ export default function SovaBeliefs() {
           beautiful and meaningful — beyond bedtime.
         </p>
 
-        <a href="#sustainability" className="sova-beliefs-button">
+        <a href="#sustainability" className="aura-beliefs-button">
           <span>Learn more about our values</span>
-          <span className="sova-beliefs-arrow">→</span>
+          <span className="aura-beliefs-arrow">→</span>
         </a>
       </div>
 
       {/* IMAGE */}
-      <div className="sova-beliefs-image">
+      <div className="aura-beliefs-image">
         <img
-          src="/images/hero/sova-beliefs.jpg"
-          alt="SOVA natural bedding surrounded by cotton fields and nature"
+          src="/images/hero/aura-beliefs.jpg"
+          alt="aura natural bedding surrounded by cotton fields and nature"
         />
       </div>
     </section>

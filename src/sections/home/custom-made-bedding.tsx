@@ -2,9 +2,9 @@ import "./custom-made-bedding.css";
 
 export default function CustomMadeBedding() {
   return (
-    <section className="sova-custom-made">
-      <div className="sova-custom-content">
-        <div className="sova-custom-eyebrow">OUR SEWING WORKSHOP</div>
+    <section className="aura-custom-made">
+      <div className="aura-custom-content">
+        <div className="aura-custom-eyebrow">OUR SEWING WORKSHOP</div>
 
         <h2>
           Custom-Made
@@ -24,16 +24,16 @@ export default function CustomMadeBedding() {
           standards.
         </p>
 
-        <a href="#custom-order" className="sova-custom-button">
+        <a href="#custom-order" className="aura-custom-button">
           Create a Custom Order
           <span>→</span>
         </a>
       </div>
 
-      <div className="sova-custom-image">
+      <div className="aura-custom-image">
         <img
           src="/images/hero/custom-made-bedding.jpg"
-          alt="SOVA custom-made luxury bedding and embroidery workshop"
+          alt="aura custom-made luxury bedding and embroidery workshop"
         />
       </div>
     </section>

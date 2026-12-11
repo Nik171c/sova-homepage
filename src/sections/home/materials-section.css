@@ -1,8 +1,8 @@
 /* ==========================================
-   SOVA — THE ART OF MATERIALS
+   aura — THE ART OF MATERIALS
 ========================================== */
 
-.sova-materials {
+.aura-materials {
   width: calc(100% - 120px);
   max-width: 1350px;
 
@@ -20,13 +20,13 @@
 
 /* IMAGE */
 
-.sova-materials-image {
+.aura-materials-image {
   width: 100%;
   height: 210px;
   overflow: hidden;
 }
 
-.sova-materials-image img {
+.aura-materials-image img {
   width: 100%;
   height: 100%;
 
@@ -38,7 +38,7 @@
 
 /* RIGHT SIDE */
 
-.sova-materials-content {
+.aura-materials-content {
   display: grid;
   grid-template-columns: 1fr 230px;
 
@@ -49,11 +49,11 @@
 
 /* TEXT */
 
-.sova-materials-text {
+.aura-materials-text {
   padding-right: 25px;
 }
 
-.sova-materials-eyebrow {
+.aura-materials-eyebrow {
   display: block;
 
   font-size: 9px;
@@ -65,7 +65,7 @@
   margin-bottom: 12px;
 }
 
-.sova-materials-text h2 {
+.aura-materials-text h2 {
   font-family: Georgia, "Times New Roman", serif;
 
   font-size: 32px;
@@ -77,7 +77,7 @@
   margin: 0 0 12px;
 }
 
-.sova-materials-text p {
+.aura-materials-text p {
   font-size: 12px;
   line-height: 1.5;
 
@@ -90,7 +90,7 @@
 
 /* LINK */
 
-.sova-materials-link {
+.aura-materials-link {
   display: inline-flex;
   align-items: center;
 
@@ -108,17 +108,17 @@
   transition: gap 0.3s ease;
 }
 
-.sova-materials-link:hover {
+.aura-materials-link:hover {
   gap: 28px;
 }
 
-.sova-materials-link span {
+.aura-materials-link span {
   font-size: 16px;
 }
 
 /* MATERIAL LIST */
 
-.sova-materials-list {
+.aura-materials-list {
   border-left: 1px solid #d6cbbd;
 
   padding-left: 22px;
@@ -129,7 +129,7 @@
   gap: 13px;
 }
 
-.sova-material-item {
+.aura-material-item {
   display: flex;
   align-items: center;
 
@@ -140,7 +140,7 @@
   font-size: 12px;
 }
 
-.sova-material-item svg {
+.aura-material-item svg {
   flex-shrink: 0;
 
   color: #8d806d;
@@ -149,17 +149,17 @@
 /* TABLET */
 
 @media (max-width: 1000px) {
-  .sova-materials {
+  .aura-materials {
     width: calc(100% - 60px);
     grid-template-columns: 35% 65%;
   }
 
-  .sova-materials-content {
+  .aura-materials-content {
     grid-template-columns: 1fr 190px;
     padding: 20px;
   }
 
-  .sova-materials-text h2 {
+  .aura-materials-text h2 {
     font-size: 28px;
   }
 }
@@ -167,7 +167,7 @@
 /* MOBILE */
 
 @media (max-width: 650px) {
-  .sova-materials {
+  .aura-materials {
     width: calc(100% - 32px);
 
     grid-template-columns: 1fr;
@@ -175,11 +175,11 @@
     margin: 40px auto;
   }
 
-  .sova-materials-image {
+  .aura-materials-image {
     height: 220px;
   }
 
-  .sova-materials-content {
+  .aura-materials-content {
     grid-template-columns: 1fr;
 
     gap: 25px;
@@ -187,15 +187,15 @@
     padding: 25px;
   }
 
-  .sova-materials-text {
+  .aura-materials-text {
     padding-right: 0;
   }
 
-  .sova-materials-text h2 {
+  .aura-materials-text h2 {
     font-size: 36px;
   }
 
-  .sova-materials-list {
+  .aura-materials-list {
     border-left: none;
     border-top: 1px solid #d6cbbd;
 

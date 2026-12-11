@@ -1,7 +1,7 @@
 export default function BedroomShowcase() {
   return (
     <section
-      aria-label="SOVA Luxury Bedroom"
+      aria-label="aura Luxury Bedroom"
       className="
         relative
         w-full
@@ -11,7 +11,7 @@ export default function BedroomShowcase() {
     >
       <img
         src="/images/brand/bedroom.jpg"
-        alt="SOVA premium white bedding with elegant embroidered detailing"
+        alt="aura premium white bedding with elegant embroidered detailing"
         loading="lazy"
         className="
           block

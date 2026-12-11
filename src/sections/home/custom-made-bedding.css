@@ -1,4 +1,4 @@
-.sova-custom-made {
+.aura-custom-made {
   width: 100%;
   min-height: 340px;
   display: grid;
@@ -9,7 +9,7 @@
   margin: 60px auto;
 }
 
-.sova-custom-content {
+.aura-custom-content {
   padding: 35px 40px;
   display: flex;
   flex-direction: column;
@@ -18,7 +18,7 @@
   z-index: 2;
 }
 
-.sova-custom-eyebrow {
+.aura-custom-eyebrow {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 3px;
@@ -26,7 +26,7 @@
   margin-bottom: 14px;
 }
 
-.sova-custom-content h2 {
+.aura-custom-content h2 {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(32px, 3.2vw, 48px);
   line-height: 0.98;
@@ -35,7 +35,7 @@
   margin: 0 0 16px;
 }
 
-.sova-custom-content p {
+.aura-custom-content p {
   font-size: 13px;
   line-height: 1.55;
   color: #30271f;
@@ -43,7 +43,7 @@
   margin: 0 0 10px;
 }
 
-.sova-custom-button {
+.aura-custom-button {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
@@ -62,20 +62,20 @@
     background 0.3s ease;
 }
 
-.sova-custom-button:hover {
+.aura-custom-button:hover {
   transform: translateY(-2px);
 }
 
-.sova-custom-button span {
+.aura-custom-button span {
   font-size: 18px;
 }
 
-.sova-custom-image {
+.aura-custom-image {
   position: relative;
   min-height: 340px;
 }
 
-.sova-custom-image img {
+.aura-custom-image img {
   display: block;
   width: 100%;
   height: 100%;
@@ -87,15 +87,15 @@
 /* TABLET */
 
 @media (max-width: 900px) {
-  .sova-custom-made {
+  .aura-custom-made {
     grid-template-columns: 45% 55%;
   }
 
-  .sova-custom-content {
+  .aura-custom-content {
     padding: 25px;
   }
 
-  .sova-custom-content p {
+  .aura-custom-content p {
     font-size: 12px;
   }
 }
@@ -103,25 +103,25 @@
 /* MOBILE */
 
 @media (max-width: 600px) {
-  .sova-custom-made {
+  .aura-custom-made {
     grid-template-columns: 1fr;
     margin: 35px auto;
     border-radius: 12px;
   }
 
-  .sova-custom-content {
+  .aura-custom-content {
     padding: 28px 24px;
   }
 
-  .sova-custom-content h2 {
+  .aura-custom-content h2 {
     font-size: 38px;
   }
 
-  .sova-custom-image {
+  .aura-custom-image {
     min-height: 260px;
   }
 
-  .sova-custom-image img {
+  .aura-custom-image img {
     min-height: 260px;
     max-height: 350px;
   }

@@ -1,0 +1,374 @@
+.aura-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: start;
+
+  padding: 16px 4.5%;
+
+  color: #ffffff;
+  background: transparent;
+
+  z-index: 10002;
+}
+
+.aura-header-left {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.aura-menu,
+.aura-icon-button,
+.aura-language {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.aura-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  transition: opacity 0.3s ease;
+}
+
+.aura-menu:hover,
+.aura-icon-button:hover {
+  opacity: 0.65;
+}
+
+/* MENU BUTTON */
+
+.aura-menu {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: opacity 0.3s ease;
+}
+
+.aura-menu:hover {
+  opacity: 0.7;
+}
+
+.aura-menu-text {
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* BRAND */
+
+.aura-header-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  text-align: center;
+  color: #ffffff;
+  text-decoration: none;
+
+  width: 100%;
+  margin-top: -3px;
+}
+
+.aura-logo {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 0.9;
+  font-weight: 400;
+  letter-spacing: -1px;
+}
+
+.aura-logo sup {
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  vertical-align: super;
+  margin-left: 2px;
+}
+
+.aura-brand-subtitle {
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  margin-top: 7px;
+}
+
+.aura-brand-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin-top: 10px;
+  width: 150px;
+}
+
+.aura-brand-divider span {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.7);
+  flex: 1;
+}
+
+.aura-tagline {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 13px;
+  margin-top: 5px;
+  letter-spacing: 0.2px;
+}
+
+/* RIGHT */
+
+.aura-header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+
+  padding-top: 2px;
+}
+
+.aura-icon-button {
+  display: flex;
+  align-items: center;
+  padding: 3px;
+}
+
+.aura-language {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.aura-enquiry {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 28px;
+  padding: 0 14px;
+
+  color: white;
+  text-decoration: none;
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1px;
+
+  transition: all 0.3s ease;
+}
+
+.aura-enquiry:hover {
+  background: #ffffff;
+  color: #172c43;
+}
+
+/* =========================================
+   MOBILE HEADER
+========================================= */
+
+@media (max-width: 480px) {
+  .aura-header {
+    padding: 12px 4%;
+  }
+
+  .aura-header-right {
+    gap: 6px;
+  }
+
+  .aura-logo {
+    font-size: 24px;
+  }
+
+  .aura-brand-subtitle {
+    font-size: 5px;
+    letter-spacing: 1px;
+  }
+
+  .aura-brand-divider {
+    width: 80px;
+    gap: 5px;
+  }
+
+  .aura-tagline {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   MENU RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .aura-menu-backdrop {
+    padding: 140px 25px 25px;
+  }
+
+  .aura-menu-window {
+    height: calc(100vh - 165px);
+  }
+}
+
+@media (max-width: 700px) {
+  .aura-menu-backdrop {
+    padding: 110px 10px 10px;
+  }
+
+  .aura-menu-window {
+    height: calc(100vh - 120px);
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   HOME HEADER
+========================================= */
+
+.aura-header--home {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  background: transparent !important;
+  background-color: transparent !important;
+
+  z-index: 10002;
+}
+
+.aura-header--home,
+.aura-header--home * {
+  color: #ffffff;
+}
+
+.aura-header--home::before,
+.aura-header--home::after {
+  background: transparent !important;
+}
+
+/* =========================================
+   CATALOG HEADER
+========================================= */
+
+/* AURA CATALOG HEADER — WINTER 3 BACKGROUND */
+
+header.aura-header.aura-header--catalog {
+  position: relative !important;
+
+  width: 100% !important;
+  height: 114px !important;
+  min-height: 114px !important;
+
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center !important;
+
+  margin: 0 !important;
+  padding: 8px 4.5% !important;
+
+  /* WINTER 3 IMAGE */
+  background-image:
+    linear-gradient(rgba(34, 70, 108, 0.12), rgba(34, 70, 108, 0.12)),
+    url("/images/hero/winter_3.jpg") !important;
+
+  background-position: center 10% !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+
+  background-color: #416789 !important;
+
+  color: #ffffff !important;
+  z-index: 10002 !important;
+  box-sizing: border-box !important;
+}
+
+/* Keep logo and navigation white */
+
+.aura-header--catalog,
+.aura-header--catalog * {
+  color: #ffffff !important;
+}
+
+/* Catalog logo */
+
+.aura-header--catalog .aura-header-brand {
+  align-self: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.aura-header--catalog .aura-logo {
+  font-size: 37px;
+  line-height: 1;
+}
+
+.aura-header--catalog .aura-brand-subtitle {
+  font-size: 7px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.aura-header--catalog .aura-brand-divider {
+  width: 140px;
+  margin-top: 7px;
+}
+
+.aura-header--catalog .aura-tagline {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Catalog header controls */
+
+.aura-header--catalog .aura-header-left,
+.aura-header--catalog .aura-header-right {
+  align-self: center;
+  padding-top: 0;
+}
+
+.aura-header--catalog,
+.aura-header--catalog * {
+  color: #ffffff;
+}
+
+.aura-header--catalog .aura-enquiry {
+  border-color: rgba(255, 255, 255, 0.8);
+  min-height: 36px;
+}
+
+/* =========================================
+   CATALOG CONTENT
+========================================= */
+
+.aura-catalog-page {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding-top: 0;
+}
+
+.aura-catalog-page .catalog-intro {
+  margin-top: 0;
+  padding-top: 20px;
+}

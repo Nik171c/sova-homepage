@@ -1,0 +1,495 @@
+/* =========================================
+   AURA MENU OVERLAY — DESKTOP
+========================================= */
+
+.aura-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+
+  padding: 155px 40px 40px;
+
+  background: rgba(9, 25, 42, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  overflow: hidden;
+}
+
+.aura-menu-window {
+  width: 100%;
+  height: calc(100vh - 195px);
+
+  display: grid;
+  grid-template-columns: 27% 73%;
+
+  background: #ffffff;
+  border-radius: 14px;
+
+  overflow: hidden;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* LEFT PANEL */
+
+.aura-menu-left {
+  background: #f7f6f4;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 28px 30px;
+
+  overflow-y: auto;
+  min-width: 0;
+}
+
+/* MENU TOP */
+
+.aura-menu-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding-bottom: 22px;
+  margin-bottom: 18px;
+
+  border-bottom: 1px solid #dedbd7;
+}
+
+.aura-menu-close {
+  background: none;
+  border: none;
+
+  padding: 4px;
+
+  cursor: pointer;
+  color: #222;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aura-menu-label {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #202020;
+}
+
+/* NAVIGATION */
+
+.aura-menu-navigation {
+  display: flex;
+  flex-direction: column;
+}
+
+/* MENU ITEMS */
+
+.aura-menu-item {
+  width: 100%;
+  min-height: 64px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 12px 15px;
+
+  border: none;
+  background: transparent;
+
+  color: #252525;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.aura-menu-item:hover {
+  background: #eee9e1;
+}
+
+.aura-menu-item.active {
+  background: #efe8df;
+  border-left: 3px solid #b08a50;
+}
+
+/* ICONS */
+
+.aura-menu-icon,
+.menu-category-icon {
+  width: 65px;
+  height: 58px;
+
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+
+  background: transparent;
+}
+
+/* MENU TEXT */
+
+.aura-menu-item-title {
+  flex: 1;
+
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.aura-menu-arrow {
+  opacity: 0.8;
+}
+
+/* NEW ARRIVALS */
+
+.simple-item {
+  min-height: 55px;
+
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+}
+
+/* ABOUT & CONTACT */
+
+.aura-menu-bottom-links {
+  margin-top: 20px;
+  padding-top: 15px;
+
+  border-top: 1px solid #dedbd7;
+}
+
+/* RIGHT PANEL */
+
+.aura-menu-right {
+  display: grid;
+
+  grid-template-columns: 38% 62%;
+  gap: 35px;
+
+  padding: 55px 40px;
+
+  background: #fff;
+
+  overflow: hidden;
+
+  min-width: 0;
+  min-height: 0;
+}
+
+/* SUBMENU */
+
+.aura-menu-submenu-content {
+  min-width: 0;
+}
+
+.aura-menu-subtitle {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+
+  color: #777;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+
+  margin-bottom: 25px;
+}
+
+.aura-menu-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 2.5vw, 40px);
+
+  font-weight: 400;
+
+  margin: 0 0 30px;
+
+  color: #202020;
+}
+
+.aura-menu-submenu-list {
+  border-top: 1px solid #dedede;
+}
+
+.aura-submenu-link {
+  min-height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #dedede;
+
+  color: #222;
+  text-decoration: none;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+
+  transition: padding 0.3s ease;
+}
+
+.aura-submenu-link:hover {
+  padding-left: 8px;
+}
+
+/* FEATURE IMAGE */
+
+.aura-menu-image-wrapper {
+  height: 100%;
+  min-height: 0;
+
+  display: flex;
+  align-items: flex-start;
+
+  overflow: hidden;
+}
+
+.aura-menu-feature-image {
+  width: 100%;
+  height: 100%;
+
+  max-height: 570px;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .aura-menu-backdrop {
+    padding: 0 20px 5vh;
+  }
+
+  .aura-menu-window {
+    height: 78vh;
+    grid-template-columns: 35% 65%;
+  }
+
+  .aura-menu-left {
+    padding: 22px;
+  }
+
+  .aura-menu-right {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 30px;
+  }
+
+  .aura-menu-image-wrapper {
+    min-height: 250px;
+    max-height: 350px;
+  }
+
+  .aura-menu-icon,
+  .menu-category-icon {
+    width: 50px;
+    height: 48px;
+  }
+
+  .aura-menu-item {
+    gap: 12px;
+    min-height: 58px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .aura-menu-backdrop {
+    padding: 0 8px 10px;
+  }
+
+  .aura-menu-window {
+    height: calc(100dvh - 110px);
+    max-height: none;
+    min-height: 0;
+
+    grid-template-columns: 1fr;
+
+    border-radius: 12px;
+  }
+
+  .aura-menu-left {
+    padding: 18px;
+  }
+
+  .aura-menu-item {
+    min-height: 54px;
+  }
+
+  .aura-menu-icon,
+  .menu-category-icon {
+    width: 45px;
+    height: 44px;
+  }
+
+  .aura-menu-right {
+    grid-template-columns: 1fr;
+
+    padding: 55px 63px 50px 40px;
+    gap: 20px;
+  }
+
+  .aura-menu-image-wrapper {
+    height: 260px;
+  }
+
+  .aura-menu-heading {
+    font-size: 28px;
+  }
+
+  .aura-submenu-link {
+    min-height: 55px;
+    font-size: 16px;
+  }
+  @media (max-width: 1100px) {
+    .aura-menu-backdrop {
+      padding: 140px 25px 25px;
+    }
+
+    .aura-menu-window {
+      height: calc(100vh - 165px);
+    }
+  }
+
+  @media (max-width: 700px) {
+    .aura-menu-backdrop {
+      padding: 110px 10px 10px;
+    }
+
+    .aura-menu-window {
+      height: calc(100vh - 120px);
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+/* =========================================
+   HIDE SCROLLBARS
+========================================= */
+
+.aura-menu-left,
+.aura-menu-right,
+.aura-menu-submenu-content,
+.aura-menu-image-wrapper {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.aura-menu-left::-webkit-scrollbar,
+.aura-menu-right::-webkit-scrollbar,
+.aura-menu-submenu-content::-webkit-scrollbar,
+.aura-menu-image-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+/* =========================================
+   PREVENT OVERFLOW
+========================================= */
+
+.aura-menu-window,
+.aura-menu-left,
+.aura-menu-right,
+.aura-menu-right > * {
+  min-width: 0;
+}
+/* ================================
+   MENU OVERLAY — ISOLATED STYLES
+================================ */
+
+/* Menu overlay must not modify the header */
+.aura-menu-backdrop {
+  position: fixed;
+  top: 140px;
+  left: 40px;
+  right: 40px;
+  bottom: 40px;
+
+  z-index: 1000;
+
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background: rgba(12, 29, 48, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Modal dimensions */
+.aura-menu-window {
+  width: 100%;
+  height: 100%;
+
+  display: grid;
+  grid-template-columns: 27% 73%;
+
+  background: #fff;
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Prevent page scroll only when menu is open */
+body.menu-open {
+  overflow: hidden !important;
+}
+
+/* Do not style header through menu selectors */
+.aura-menu-backdrop,
+.aura-menu-backdrop * {
+  box-sizing: border-box;
+}
+
+/* Desktop */
+@media (max-width: 1100px) {
+  .aura-menu-backdrop {
+    top: 120px;
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .aura-menu-backdrop {
+    top: 100px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+  }
+
+  .aura-menu-window {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,4 +1,4 @@
-.sova-sample-banner {
+.aura-sample-banner {
   width: 100%;
   min-height: 120px;
   background-image: url("/images/hero/mountains.png");
@@ -8,7 +8,7 @@
   overflow: hidden;
 }
 
-.sova-sample-overlay {
+.aura-sample-overlay {
   width: 100%;
   min-height: 120px;
   background: linear-gradient(
@@ -19,7 +19,7 @@
   );
 }
 
-.sova-sample-container {
+.aura-sample-container {
   width: min(100% - 100px, 1440px);
   min-height: 120px;
   margin: 0 auto;
@@ -30,7 +30,7 @@
   gap: 40px;
 }
 
-.sova-sample-text h2 {
+.aura-sample-text h2 {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 26px;
   font-weight: 400;
@@ -39,14 +39,14 @@
   margin: 0 0 8px;
 }
 
-.sova-sample-text p {
+.aura-sample-text p {
   font-size: 12px;
   line-height: 1.5;
   color: #f5eee4;
   margin: 0;
 }
 
-.sova-sample-button {
+.aura-sample-button {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
@@ -66,23 +66,23 @@
   transition: all 0.3s ease;
 }
 
-.sova-sample-button span {
+.aura-sample-button span {
   font-size: 16px;
   transition: transform 0.3s ease;
 }
 
-.sova-sample-button:hover {
+.aura-sample-button:hover {
   background: #d0b277;
 }
 
-.sova-sample-button:hover span {
+.aura-sample-button:hover span {
   transform: translateX(5px);
 }
 
 /* Tablet */
 
 @media (max-width: 900px) {
-  .sova-sample-container {
+  .aura-sample-container {
     width: calc(100% - 50px);
   }
 }
@@ -90,12 +90,12 @@
 /* Mobile */
 
 @media (max-width: 768px) {
-  .sova-sample-banner,
-  .sova-sample-overlay {
+  .aura-sample-banner,
+  .aura-sample-overlay {
     min-height: 210px;
   }
 
-  .sova-sample-container {
+  .aura-sample-container {
     width: calc(100% - 40px);
     min-height: 210px;
 
@@ -105,19 +105,19 @@
     gap: 22px;
   }
 
-  .sova-sample-text h2 {
+  .aura-sample-text h2 {
     font-size: 23px;
   }
 
-  .sova-sample-text p {
+  .aura-sample-text p {
     font-size: 11px;
   }
 
-  .sova-sample-text p br {
+  .aura-sample-text p br {
     display: none;
   }
 
-  .sova-sample-button {
+  .aura-sample-button {
     padding: 12px 18px;
   }
 }
