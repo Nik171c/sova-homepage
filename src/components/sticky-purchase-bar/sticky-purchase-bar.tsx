@@ -138,8 +138,7 @@ const formatPrice = (price: number) =>
 export default function StickyPurchaseBar() {
   const [activeComponent, setActiveComponent] =
     useState<ComponentId>("pillowcases");
-  const [openComponent, setOpenComponent] =
-    useState<ComponentId | null>(null);
+  const [openComponent, setOpenComponent] = useState<ComponentId | null>(null);
   const [quantity, setQuantity] = useState(24);
   const [visible, setVisible] = useState(true);
 
@@ -153,9 +152,7 @@ export default function StickyPurchaseBar() {
     pillowcases: "standard",
   });
 
-  const selected = components.find(
-    (item) => item.id === activeComponent,
-  )!;
+  const selected = components.find((item) => item.id === activeComponent)!;
 
   const selectedComponent = openComponent
     ? componentData.find((item) => item.id === openComponent)
@@ -271,9 +268,7 @@ export default function StickyPurchaseBar() {
                 <button
                   type="button"
                   key={size.id}
-                  className={`aura-size-option ${
-                    isSelected ? "active" : ""
-                  }`}
+                  className={`aura-size-option ${isSelected ? "active" : ""}`}
                   onClick={() =>
                     handleSizeChange(selectedComponent.id, size.id)
                   }
@@ -390,12 +385,6 @@ export default function StickyPurchaseBar() {
         </div>
 
         {/* PRICE ACTIONS */}
-        <div className="aura-price-summary">
-          <strong>{formatPrice(totalPrice)}</strong>
-          <span>
-            for {quantity} {quantity === 1 ? "pc." : "pcs."}
-          </span>
-        </div>
 
         <div className="aura-actions">
           <button
