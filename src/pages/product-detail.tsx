@@ -640,107 +640,12 @@ export default function ProductDetail() {
                     }
                   }}
                 >
-                  {/* ADDITIONAL PRODUCT HOTSPOTS */}
-
-                  {position === 0 && (
-                    <>
-                      <div className="aura-hotspot aura-hotspot-pillows">
-                        <ProductHotspotButton
-                          name="Pillowcases"
-                          price="NOK 590"
-                          onClick={() =>
-                            addToCart({
-                              id: "pillowcases",
-                              name: "Pillowcases",
-                              price: 590,
-                            })
-                          }
-                        />
-                      </div>
-
-                      <div className="aura-hotspot aura-hotspot-runner">
-                        <ProductHotspotButton
-                          name="Bed Runner"
-                          price="NOK 890"
-                          onClick={() =>
-                            addToCart({
-                              id: "bed-runner",
-                              name: "Bed Runner",
-                              price: 890,
-                            })
-                          }
-                        />
-                      </div>
-
-                      <div className="aura-hotspot aura-hotspot-duvet">
-                        <ProductHotspotButton
-                          name="Duvet Cover"
-                          price="NOK 1,290"
-                          onClick={() =>
-                            addToCart({
-                              id: "duvet-cover",
-                              name: "Duvet Cover",
-                              price: 1290,
-                            })
-                          }
-                        />
-                      </div>
-                    </>
-                  )}
-
-                  {/* PRODUCT HOTSPOTS ON BED IMAGE */}
-                  {index === 0 && (
-                    <>
-                      <div className="aura-hotspot aura-hotspot-pillows">
-                        <ProductHotspotButton
-                          name="Pillowcases"
-                          price="NOK 590"
-                          onClick={() =>
-                            addToCart({
-                              id: "pillowcases",
-                              name: "Pillowcases",
-                              price: 590,
-                            })
-                          }
-                        />
-                      </div>
-
-                      <div className="aura-hotspot aura-hotspot-runner">
-                        <ProductHotspotButton
-                          name="Bed Runner"
-                          price="NOK 890"
-                          onClick={() =>
-                            addToCart({
-                              id: "bed-runner",
-                              name: "Bed Runner",
-                              price: 890,
-                            })
-                          }
-                        />
-                      </div>
-
-                      <div className="aura-hotspot aura-hotspot-duvet">
-                        <ProductHotspotButton
-                          name="Duvet Cover"
-                          price="NOK 1,290"
-                          onClick={() =>
-                            addToCart({
-                              id: "duvet-cover",
-                              name: "Duvet Cover",
-                              price: 1290,
-                            })
-                          }
-                        />
-                      </div>
-                    </>
-                  )}
                   {/* IMAGE LABEL */}
                   <div className="aura-main-overlay">
                     <span className="aura-image-category">AURA COLLECTION</span>
 
                     <span className="aura-main-label">{item.label}</span>
                   </div>
-
                   {/* FULLSCREEN ZOOM */}
                   <button
                     className="aura-main-zoom"
@@ -752,7 +657,6 @@ export default function ProductDetail() {
                   >
                     <Maximize2 size={20} />
                   </button>
-
                   {/* NAVIGATION */}
                   {position === 0 && (
                     <>
