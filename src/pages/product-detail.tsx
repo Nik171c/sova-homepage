@@ -1,7 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import StickyPurchaseBar from "../components/sticky-purchase-bar/sticky-purchase-bar";
 import CompleteTheLook from "../components/complete-the-look/complete-the-look";
-import ProductHotspotButton from "../components/common/product-hotspot-button";
 import type {
   CSSProperties,
   PointerEvent as ReactPointerEvent,
@@ -560,36 +559,6 @@ export default function ProductDetail() {
     setViewerIndex(index);
   };
   // ADDITIONAL PRODUCTS — ADD TO CART
-
-  type CartItem = {
-    id: string;
-    name: string;
-    price: number;
-  };
-
-  const addToCart = (item: CartItem) => {
-    const savedCart = localStorage.getItem("sova-cart");
-
-    const cart: CartItem[] = savedCart ? JSON.parse(savedCart) : [];
-
-    const existingIndex = cart.findIndex((product) => product.id === item.id);
-
-    if (existingIndex >= 0) {
-      cart[existingIndex] = {
-        ...cart[existingIndex],
-      };
-    } else {
-      cart.push(item);
-    }
-
-    localStorage.setItem("sova-cart", JSON.stringify(cart));
-
-    window.dispatchEvent(
-      new CustomEvent("sova:add-to-cart", {
-        detail: cart,
-      }),
-    );
-  };
 
   return (
     <div
