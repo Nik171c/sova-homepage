@@ -206,55 +206,6 @@ export default function CompleteTheLook({
               alt={mainProduct.name}
               className="ctl-bedroom-photo"
             />
-            {/* PRODUCT HOTSPOTS — ONLY ON THE ACTIVE BEDDING IMAGE */}
-
-            <>
-              {/* PILLOWCASES */}
-              <div className="aura-hotspot aura-hotspot-pillows">
-                <ProductHotspotButton
-                  name="Pillowcases"
-                  price="NOK 590"
-                  onClick={() =>
-                    addToCart({
-                      id: "pillowcases",
-                      name: "Pillowcases",
-                      price: 590,
-                    })
-                  }
-                />
-              </div>
-
-              {/* BED RUNNER */}
-              <div className="aura-hotspot aura-hotspot-runner">
-                <ProductHotspotButton
-                  name="Bed Runner"
-                  price="NOK 890"
-                  onClick={() =>
-                    addToCart({
-                      id: "bed-runner",
-                      name: "Bed Runner",
-                      price: 890,
-                    })
-                  }
-                />
-              </div>
-
-              {/* DUVET COVER */}
-              <div className="aura-hotspot aura-hotspot-duvet">
-                <ProductHotspotButton
-                  name="Duvet Cover"
-                  price="NOK 1,290"
-                  onClick={() =>
-                    addToCart({
-                      id: "duvet-cover",
-                      name: "Duvet Cover",
-                      price: 1290,
-                    })
-                  }
-                />
-              </div>
-            </>
-
             {/* PILLOWCASES HOTSPOT */}
             <div className="ctl-hotspot ctl-hotspot-pillows">
               <ProductHotspotButton
@@ -292,7 +243,7 @@ export default function CompleteTheLook({
                 price="NOK 1,290"
                 onClick={() => {
                   addToCart({
-                    id: "duvet-cover",
+                    id: "duvet",
                     name: "Duvet Cover",
                     price: 1290,
                   });
@@ -320,51 +271,6 @@ export default function CompleteTheLook({
             >
               <Search size={17} />
             </button>
-
-            {/* PILLOWCASES HOTSPOT */}
-            <div className="ctl-hotspot ctl-hotspot-pillows">
-              <ProductHotspotButton
-                name="Pillowcases"
-                price="NOK 590"
-                onClick={() =>
-                  addToCart({
-                    id: "pillowcases",
-                    name: "Pillowcases",
-                    price: 590,
-                  })
-                }
-              />
-            </div>
-
-            {/* BED RUNNER HOTSPOT */}
-            <div className="ctl-hotspot ctl-hotspot-runner">
-              <ProductHotspotButton
-                name="Bed Runner"
-                price="NOK 890"
-                onClick={() =>
-                  addToCart({
-                    id: "bed-runner",
-                    name: "Bed Runner",
-                    price: 890,
-                  })
-                }
-              />
-            </div>
-
-            {/* DUVET COVER HOTSPOT */}
-            <div className="ctl-hotspot ctl-hotspot-duvet">
-              <ProductHotspotButton
-                name="Duvet Cover"
-                price="NOK 1,290"
-                onClick={() =>
-                  addToCart({
-                    id: "duvet",
-                    name: "Duvet Cover",
-                    price: 1290,
-                  })
-                }
-              />
-            </div>
 
             {/* MAIN PRODUCT LABEL */}
             <div className="ctl-main-label">
