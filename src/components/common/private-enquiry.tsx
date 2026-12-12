@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import type { FormEvent } from "react";
 import "./private-enquiry.css";
 
 const products = [
@@ -34,7 +35,23 @@ const products = [
 
 const sizes = ["200 × 220 cm", "210 × 240 cm", "240 × 260 cm", "Custom size"];
 
-function SizeSelector({ value, onChange }) {
+type ProductSize =
+  | {
+      type: "standard";
+      size: string;
+    }
+  | {
+      type: "custom";
+      width: string;
+      length: string;
+    };
+
+type SizeSelectorProps = {
+  value: ProductSize;
+  onChange: (value: ProductSize) => void;
+};
+
+function SizeSelector({ value, onChange }: SizeSelectorProps) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -69,8 +86,8 @@ function SizeSelector({ value, onChange }) {
                   if (isCustom) {
                     onChange({
                       type: "custom",
-                      width: value.width || "",
-                      length: value.length || "",
+                      width: value.type === "custom" ? value.width : "",
+                      length: value.type === "custom" ? value.length : "",
                     });
                   } else {
                     onChange({
@@ -91,6 +108,7 @@ function SizeSelector({ value, onChange }) {
             <div className="custom-size-fields">
               <div className="custom-size-field">
                 <label>Width</label>
+
                 <input
                   type="number"
                   min="1"
@@ -109,6 +127,7 @@ function SizeSelector({ value, onChange }) {
 
               <div className="custom-size-field">
                 <label>Length</label>
+
                 <input
                   type="number"
                   min="1"
@@ -134,24 +153,42 @@ function SizeSelector({ value, onChange }) {
 
 export default function PrivateEnquiry() {
   const [open, setOpen] = useState(false);
-  const [selected, setSelected] = useState([3]);
-  const [quantities, setQuantities] = useState({
-    1: 20,
-    2: 30,
-    3: 70,
-    4: 10,
-  });
 
-  const [productSizes, setProductSizes] = useState({
-    1: { type: "standard", size: "210 × 240 cm" },
-    2: { type: "standard", size: "200 × 220 cm" },
-    3: { type: "standard", size: "210 × 240 cm" },
-    4: { type: "standard", size: "240 × 260 cm" },
-  });
+  const [selected, setSelected] = useState<number[]>([3]);
+
+  const [quantities, setQuantities] = useState<Record<number, number | string>>(
+    {
+      1: 20,
+      2: 30,
+      3: 70,
+      4: 10,
+    },
+  );
+
+  const [productSizes, setProductSizes] = useState<Record<number, ProductSize>>(
+    {
+      1: {
+        type: "standard",
+        size: "210 × 240 cm",
+      },
+      2: {
+        type: "standard",
+        size: "200 × 220 cm",
+      },
+      3: {
+        type: "standard",
+        size: "210 × 240 cm",
+      },
+      4: {
+        type: "standard",
+        size: "240 × 260 cm",
+      },
+    },
+  );
 
   const [company, setCompany] = useState("");
   const [email, setEmail] = useState("");
-  const [logo, setLogo] = useState(null);
+  const [logo, setLogo] = useState<File | null>(null);
   const [comment, setComment] = useState("");
 
   const totalSets = selected.reduce(
@@ -162,36 +199,40 @@ export default function PrivateEnquiry() {
   useEffect(() => {
     if (!open) return;
 
-    const handleEscape = (e) => {
-      if (e.key === "Escape") setOpen(false);
+    const handleEscape = (e: globalThis.KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+      }
     };
 
     document.addEventListener("keydown", handleEscape);
 
-    return () => document.removeEventListener("keydown", handleEscape);
+    return () => {
+      document.removeEventListener("keydown", handleEscape);
+    };
   }, [open]);
 
-  const toggleProduct = (id) => {
+  const toggleProduct = (id: number) => {
     setSelected((prev) =>
       prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id],
     );
   };
 
-  const updateQuantity = (id, value) => {
+  const updateQuantity = (id: number, value: string) => {
     setQuantities((prev) => ({
       ...prev,
       [id]: value,
     }));
   };
 
-  const updateSize = (id, value) => {
+  const updateSize = (id: number, value: ProductSize) => {
     setProductSizes((prev) => ({
       ...prev,
       [id]: value,
     }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
     const enquiry = {
@@ -199,6 +240,7 @@ export default function PrivateEnquiry() {
       email,
       logo: logo?.name || null,
       comment,
+
       products: products
         .filter((product) => selected.includes(product.id))
         .map((product) => ({
@@ -236,6 +278,7 @@ export default function PrivateEnquiry() {
                 <div className="aura-logo">
                   AURA<sup>®</sup>
                 </div>
+
                 <div className="aura-subtitle">
                   TEXTILE & MACRAMÉ
                   <br />
@@ -245,6 +288,7 @@ export default function PrivateEnquiry() {
 
               <div className="enquiry-heading">
                 <h2>Request a Commercial Offer</h2>
+
                 <p>
                   For Hotels & Hytter · Custom Sizes · Personalisation · B2B
                   Terms
@@ -270,6 +314,7 @@ export default function PrivateEnquiry() {
                   <div className="section-title-row">
                     <div className="section-title">
                       <span className="step-number">1</span>
+
                       <h3>Select Products & Quantities</h3>
                     </div>
 
@@ -319,6 +364,7 @@ export default function PrivateEnquiry() {
 
                           <div className="product-quantity">
                             <label className="field-label">Qty</label>
+
                             <input
                               type="number"
                               min="1"
@@ -343,14 +389,18 @@ export default function PrivateEnquiry() {
 
                   <div className="products-footer">
                     <button className="add-product-button" type="button">
-                      <span>＋</span> Add Another Bedding Set
+                      <span>＋</span>
+                      Add Another Bedding Set
                     </button>
 
                     <div className="order-total">
                       <span className="stack-icon">▱</span>
                       <span>Total:</span>
+
                       <strong>{selected.length} product</strong>
+
                       <span>·</span>
+
                       <strong className="total-sets">{totalSets} sets</strong>
                     </div>
                   </div>
@@ -368,6 +418,7 @@ export default function PrivateEnquiry() {
                         <label>
                           Company / Property <span>*</span>
                         </label>
+
                         <input
                           required
                           value={company}
@@ -380,6 +431,7 @@ export default function PrivateEnquiry() {
                         <label>
                           Email <span>*</span>
                         </label>
+
                         <input
                           type="email"
                           required
@@ -462,9 +514,11 @@ export default function PrivateEnquiry() {
                     <h3>
                       AI Room Preview <span>AI</span>
                     </h3>
+
                     <p>
                       See how the selected bedding set looks in your own room.
                     </p>
+
                     <button type="button">Try Now →</button>
                   </div>
                 </div>
@@ -478,10 +532,12 @@ export default function PrivateEnquiry() {
                     <h3>
                       AI Style Assistant <span>AI</span>
                     </h3>
+
                     <p>
                       Get colour and style recommendations for your hotel or
                       hytte.
                     </p>
+
                     <button type="button">Get Suggestions →</button>
                   </div>
                 </div>
@@ -495,9 +551,11 @@ export default function PrivateEnquiry() {
                     <h3>
                       AI Size Assistant <span>AI</span>
                     </h3>
+
                     <p>
                       Find the right sizes or create custom sizes with guidance.
                     </p>
+
                     <button type="button">Calculate Sizes →</button>
                   </div>
                 </div>
@@ -511,13 +569,19 @@ export default function PrivateEnquiry() {
                     <h3>
                       Logo Preview <span>AI</span>
                     </h3>
+
                     <p>
                       Upload your logo and see it on the selected bedding set.
                     </p>
+
                     <button
                       type="button"
                       onClick={() =>
-                        document.querySelector(".upload-button input")?.click()
+                        document
+                          .querySelector<HTMLInputElement>(
+                            ".upload-button input",
+                          )
+                          ?.click()
                       }
                     >
                       Upload & Preview →

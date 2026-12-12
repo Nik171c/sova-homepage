@@ -484,8 +484,6 @@ export default function ProductDetail() {
     window.location.href = "/commercial-enquiry";
   };
 
-  const activeImage = gallery[activeIndex];
-
   const changeSlide = (direction: number) => {
     setActiveIndex(
       (current) => (current + direction + gallery.length) % gallery.length,

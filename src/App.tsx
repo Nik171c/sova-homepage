@@ -30,21 +30,12 @@ function App() {
     };
   }, []);
 
+  // MATERIALS PAGE
   if (pathname === "/materials") {
     return (
       <>
         <Header />
         <MaterialsDetails />
-      </>
-    );
-  }
-
-  if (pathname === "/collections/bedding") {
-    return (
-      <>
-        <Header variant="catalog" />
-        <BeddingCatalogPage />
-        <Footer />
       </>
     );
   }
@@ -60,11 +51,9 @@ function App() {
     );
   }
 
-  // ALL PRODUCT DETAIL PAGES
+  // PRODUCT DETAIL PAGES
   if (pathname.startsWith("/products/")) {
-    const productSlug = pathname.split("/").filter(Boolean).pop() || "";
-
-    return <ProductDetail productSlug={productSlug} />;
+    return <ProductDetail />;
   }
 
   // HOME PAGE
