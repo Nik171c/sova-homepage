@@ -57,25 +57,27 @@ function App() {
   }
 
   // HOME PAGE
-  return (
-    <>
-      <Header />
+  if (/^\/products\/[^/]+\/?$/.test(pathname)) {
+    return (
+      <>
+        <Header />
 
-      <main>
-        <HeroSection />
-        <HospitalityCards />
-        <BeddingCarousel />
-        <BedroomShowcase />
-        <CustomMadeBedding />
-        <MaterialsSection />
-        <AuraBeliefs />
-        <Testimonials />
-        <SampleBanner />
-      </main>
+        <main>
+          <HeroSection />
+          <HospitalityCards />
+          <BeddingCarousel />
+          <BedroomShowcase />
+          <CustomMadeBedding />
+          <MaterialsSection />
+          <AuraBeliefs />
+          <Testimonials />
+          <SampleBanner />
+        </main>
 
-      <Footer />
-    </>
-  );
+        <Footer />
+      </>
+    );
+  }
 }
 
 export default App;
